@@ -16,31 +16,47 @@
 body {
     font-family: var(--body-font);
     color: var(--primary-color);
+    background-color: white;
 }
 
-header,
-main,
-footer {
-    width: 840px;
-    margin: 0 auto;
-}
+/* Header */
 
 header {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
     align-items: center;
-    justify-content: space-around;
     background-color: var(--accent2-color);
-    padding: 15px;
+    padding: 15px 30px;
 }
 
 header img {
     width: 100px;
+    height: auto;
 }
 
-nav a {
-    margin: 10px;
-    color: var(--primary-color);
+header nav ul {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
 }
+
+header nav li {
+    padding: 10px;
+}
+
+header nav a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: bold;
+    padding: 10px;
+}
+
+header nav a:hover {
+    color: #a34c00;
+}
+
+/* Headings */
 
 h1,
 h2 {
@@ -48,13 +64,19 @@ h2 {
     color: var(--primary-color);
 }
 
-nav,
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
+h2 {
+    margin-bottom: 20px;
 }
+
+/* Main content */
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* Hero section */
 
 .hero {
     position: relative;
@@ -74,7 +96,7 @@ article {
     text-align: center;
     background-color: var(--primary-color);
     color: white;
-    opacity: 0.85;
+    opacity: 0.95;
 }
 
 .hero article {
@@ -83,7 +105,9 @@ article {
     left: 20px;
     right: 20px;
     background-color: var(--accent2-color);
-    opacity: 0.9;
+    opacity: 0.97;
+    padding: 15px;
+    overflow: auto;
 }
 
 .hero article img {
@@ -92,15 +116,82 @@ article {
     margin: 10px;
 }
 
-section {
+/* History section */
+
+.history {
+    padding: 30px;
     text-align: center;
 }
+
+.history-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    gap: 20px;
+}
+
+.history-content img {
+    width: 100%;
+    height: auto;
+}
+
+.history-content p {
+    line-height: 1.6;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Adventures section */
+
+.adventures {
+    padding: 30px;
+    text-align: center;
+}
+
+.adventure-gallery {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.adventure-gallery figure {
+    width: 18%;
+    margin: 0;
+}
+
+.adventure-gallery img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+}
+
+.adventure-gallery figcaption {
+    font-size: 14px;
+    font-weight: bold;
+    padding: 8px;
+    color: var(--primary-color);
+}
+
+/* Footer */
 
 footer {
     display: flex;
     justify-content: space-between;
     align-items: center;
     background-color: var(--accent2-color);
+    padding: 15px 30px;
+    margin: 20px auto;
+}
+
+footer p {
+    padding: 10px;
+}
+
+.socialmedia {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 15px;
 }
 
 .socialmedia a {
@@ -109,35 +200,5 @@ footer {
 
 .socialmedia img {
     width: 30px;
-}
-
-.logo {
-    font-family: Georgia, serif;
-    font-size: 22px;
-    font-weight: bold;
-    color: var(--primary-color);
-    text-decoration: none;
-}
-
-header,
-main,
-footer {
-    width: 90%;
-    max-width: 840px;
-    margin: 0 auto;
-}
-
-header nav {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-}
-
-header nav a {
-    text-decoration: none;
-}
-
-.socialmedia a {
-    text-decoration: none;
-    margin: 5px;
+    height: 30px;
 }
