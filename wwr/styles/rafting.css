@@ -190,18 +190,18 @@ footer p {
     padding: 10px;
 }
 
-.socialmedia {
+.social media {
     display: flex;
     align-items: center;
     justify-content: flex-end;
     gap: 15px;
 }
 
-.socialmedia a {
+.social media a {
     text-decoration: none;
 }
 
-.socialmedia img {
+.social media img {
     width: 30px;
     height: 30px;
 }
